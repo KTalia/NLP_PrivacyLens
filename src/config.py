@@ -15,14 +15,31 @@ FAKER_SEED = 42                  # so the fake names are the same on every run
 NER_MODEL = "dslim/bert-base-NER"
 NER_THRESHOLD = 0.7  # placeholder – will be choosen in the dev set (0.5 / 0.7 / 0.9)
 
-# ai4privacy has ~50 fine-grained labels -> map them to the 7 types in the brief.
-# Fill this in after printing the real label list (see notebook cell below).
+# ai4privacy has 56 fine-grained labels -> mapped to 9 PII types (7 from the brief + URL, IP).
 
 LABEL_MAP = {
-    "FIRSTNAME": "PERSON", "LASTNAME": "PERSON", "MIDDLENAME": "PERSON",
+    # PERSON
+    "FIRSTNAME": "PERSON", "MIDDLENAME": "PERSON", "LASTNAME": "PERSON",
+    # EMAIL / PHONE
     "EMAIL": "EMAIL",
-    "STREET": "LOCATION", "CITY": "LOCATION", "ZIPCODE": "LOCATION",
+    "PHONENUMBER": "PHONE",
+    # LOCATION
+    "STREET": "LOCATION", "BUILDINGNUMBER": "LOCATION", "SECONDARYADDRESS": "LOCATION",
+    "CITY": "LOCATION", "COUNTY": "LOCATION", "STATE": "LOCATION",
+    "ZIPCODE": "LOCATION", "NEARBYGPSCOORDINATE": "LOCATION",
+    # ORG
+    "COMPANYNAME": "ORG",
+    # DATE
     "DATE": "DATE", "DOB": "DATE",
-    "IBAN": "ID", "CREDITCARDNUMBER": "ID", "SSN": "ID",
-    # add the phone label, company label, IPs/URLs etc. once you've seen the list
+    # ID (numbers, codes, credentials)
+    "SSN": "ID", "IBAN": "ID", "ACCOUNTNUMBER": "ID", "CREDITCARDNUMBER": "ID",
+    "CREDITCARDCVV": "ID", "PIN": "ID", "MASKEDNUMBER": "ID", "PHONEIMEI": "ID",
+    "VEHICLEVIN": "ID", "VEHICLEVRM": "ID", "BITCOINADDRESS": "ID",
+    "ETHEREUMADDRESS": "ID", "LITECOINADDRESS": "ID", "USERNAME": "ID", "PASSWORD": "ID",
+    # URL / IP
+    "URL": "URL",
+    "IPV4": "IP", "IPV6": "IP", "IP": "IP", "MAC": "IP",
 }
+# Anything not listed above (PREFIX, AGE, GENDER, JOBTITLE, AMOUNT, ...) -> "OUT_OF_SCOPE"
+OUT_OF_SCOPE = "OUT_OF_SCOPE"
+PII_TYPES = ["PERSON", "EMAIL", "PHONE", "LOCATION", "ORG", "DATE", "ID", "URL", "IP"]

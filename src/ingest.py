@@ -17,7 +17,7 @@ def to_documents(df):
     docs["gold_spans"] = df["privacy_mask"].apply(
         lambda mask: [{"start": int(m["start"]), "end": int(m["end"]),
                        "label": m["label"],
-                       "type": config.LABEL_MAP.get(m["label"], "OTHER")}
+                       "type": config.LABEL_MAP.get(m["label"], config.OUT_OF_SCOPE)}
                       for m in mask]
     )
     return docs
