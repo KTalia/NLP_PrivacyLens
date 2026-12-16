@@ -3,6 +3,19 @@ from datasets import load_dataset
 from src import config
 
 
+def load_or_run():
+    """Use the saved dev/test files if they exist; otherwise create them."""
+    import pandas as pd
+    dev_path = config.PROCESSED_DIR / "dev.parquet"
+    test_path = config.PROCESSED_DIR / "test.parquet"
+    if dev_path.exists() and test_path.exists():
+        print("Loading saved dev/test split from data/processed/")
+        dev, test = pd.read_parquet(dev_path), pd.read_parquet(test_path)
+        return apply_label_map(dev), apply_label_map(test)   # always use the current LABEL_MAP
+    print("No saved split found – creating it")
+    return run()
+
+
 def load_raw():
     ds = load_dataset(config.DATASET_NAME, split="train")
     ds = ds.filter(lambda row: row["language"] == "en")   # brief: English only
@@ -36,3 +49,13 @@ def run(save=True):
         dev.to_parquet(config.PROCESSED_DIR / "dev.parquet")
         test.to_parquet(config.PROCESSED_DIR / "test.parquet")
     return dev, test
+
+
+def apply_label_map(df):
+    """(Re)compute each gold span's type from config.LABEL_MAP, so saved files never go stale."""
+    df = df.copy()
+    df["gold_spans"] = df["gold_spans"].apply(
+        lambda spans: [{**s, "type": config.LABEL_MAP.get(s["label"], config.OUT_OF_SCOPE)}
+                       for s in spans]
+    )
+    return df
