@@ -2,8 +2,7 @@
 transformers==5.27.1
 datasets==5.2.0
 sentence-transformers==6.3.0
-torch>=2.15   # GPU build: see README (pytorch.org selector, e.g. cu132)
-
+torch>=2.15   
 # Data & evaluation
 pandas==3.1.2
 pyarrow==26.0.1

@@ -226,3 +226,4 @@ __marimo__/
 
 models/
 .ipynb_checkpoints/
+outputs/mapping/
