@@ -1,0 +1,56 @@
+doc_id,type,source,rule,text
+doc_0004,ORG,ner,,IMEI
+doc_0068,ORG,ner,,School Counseling Department
+doc_0069,ORG,ner,,Chess Club
+doc_0074,ORG,ner,,Global Health
+doc_0088,ORG,ner,,Literacy Program
+doc_0097,ORG,ner,,Litecoin
+doc_0117,ORG,ner,,Distance Learning
+doc_0125,ORG,ner,,Medical Imaging
+doc_0128,ORG,ner,,IMEI
+doc_0154,ORG,ner,,Ethereum
+doc_0155,ORG,ner,,Sports Medicine
+doc_0171,ORG,ner,,Education
+doc_0171,PERSON,ner,,Tune
+doc_0191,ORG,ner,,IBAN
+doc_0193,ORG,ner,,ICU
+doc_0230,ORG,ner,,PhoneIMEI
+doc_0246,ORG,ner,,I
+doc_0246,ORG,ner,,O
+doc_0298,ORG,ner,,Student Volunteer Programs
+doc_0300,ORG,ner,,IMEI
+doc_0303,ORG,ner,,IMEI
+doc_0322,ORG,ner,,Market Research
+doc_0366,ORG,ner,,ASD
+doc_0375,ORG,ner,,Intellectual Property
+doc_0391,ORG,ner,,Teen Reproductive Health
+doc_0414,LOCATION,ner,,Health Center
+doc_0448,ORG,ner,,Robotics Team
+doc_0468,ORG,ner,,Team
+doc_0468,ORG,ner,,Bitcoin
+doc_0469,ORG,ner,,IMEI
+doc_0492,ORG,ner,,ICU
+doc_0514,ORG,ner,,ER
+doc_0527,ORG,ner,,Health Informatics
+doc_0540,ORG,ner,,Loan
+doc_0553,ORG,ner,,MAC
+doc_0560,ORG,ner,,Gifted Programs
+doc_0582,ORG,ner,,Mauris
+doc_0598,ORG,ner,,Bitcoin
+doc_0602,ORG,ner,,Emergency Department
+doc_0605,PERSON,ner,,Suspect
+doc_0630,ORG,ner,,Ethereum
+doc_0645,ORG,ner,,HIPAA
+doc_0712,ORG,ner,,Orthopedics
+doc_0717,ORG,ner,,Arts in Education
+doc_0720,ORG,ner,,Litecoin
+doc_0731,ORG,ner,,Audit
+doc_0743,LOCATION,ner,,Northeast
+doc_0748,ORG,ner,,Leadership in Education Program
+doc_0750,ORG,ner,,Bitcoin
+doc_0750,ORG,ner,,Litecoin
+doc_0750,ORG,ner,,Litecoin
+doc_0764,ORG,ner,,IBAN
+doc_0794,ORG,ner,,IBAN
+doc_0795,ORG,ner,,Litecoin
+doc_0798,ORG,ner,,ICU

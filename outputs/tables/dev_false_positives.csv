@@ -1,0 +1,4 @@
+doc_id,type,source,rule,text
+doc_0490,PERSON,ner,,Hashimoto
+doc_0383,ORG,ner,,Litecoin Wallet
+doc_0398,ORG,ner,,IBAN

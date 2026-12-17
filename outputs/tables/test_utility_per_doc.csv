@@ -1,0 +1,751 @@
+doc_id,topic_original,topic_anonymised,cosine
+doc_0000,finance and banking,law and legal matters,0.60319984
+doc_0001,technology and IT,technology and IT,0.8929046
+doc_0002,business and companies,business and companies,0.7831402
+doc_0003,education and school,education and school,0.60946524
+doc_0004,health and medicine,health and medicine,0.74999154
+doc_0005,technology and IT,technology and IT,0.80985415
+doc_0006,health and medicine,health and medicine,0.8927917
+doc_0007,technology and IT,technology and IT,0.9223253
+doc_0008,finance and banking,finance and banking,0.9574165
+doc_0009,education and school,education and school,0.9220178
+doc_0010,business and companies,business and companies,0.94665194
+doc_0011,technology and IT,law and legal matters,0.9177983
+doc_0012,education and school,education and school,0.9148601
+doc_0013,health and medicine,health and medicine,0.7659768
+doc_0014,education and school,education and school,0.8211161
+doc_0015,technology and IT,technology and IT,0.6697688
+doc_0016,jobs and workplace,jobs and workplace,0.9340664
+doc_0017,health and medicine,health and medicine,0.9481201
+doc_0018,education and school,education and school,0.9170795
+doc_0019,law and legal matters,technology and IT,0.7162144
+doc_0020,health and medicine,health and medicine,0.7997426
+doc_0021,law and legal matters,law and legal matters,0.88939875
+doc_0022,law and legal matters,law and legal matters,0.8441906
+doc_0024,health and medicine,health and medicine,0.53501916
+doc_0025,education and school,technology and IT,0.75306964
+doc_0026,health and medicine,health and medicine,0.8628824
+doc_0027,health and medicine,health and medicine,0.7695828
+doc_0028,education and school,education and school,0.9943646
+doc_0029,business and companies,technology and IT,0.86260283
+doc_0031,law and legal matters,law and legal matters,0.9107319
+doc_0032,business and companies,business and companies,0.9201537
+doc_0033,business and companies,business and companies,0.60478985
+doc_0034,technology and IT,technology and IT,0.58489805
+doc_0035,law and legal matters,law and legal matters,0.9166222
+doc_0036,health and medicine,health and medicine,0.9381658
+doc_0037,law and legal matters,law and legal matters,0.95490503
+doc_0038,education and school,education and school,0.9404987
+doc_0040,law and legal matters,law and legal matters,0.77328664
+doc_0041,finance and banking,finance and banking,0.93120384
+doc_0042,law and legal matters,law and legal matters,0.99999994
+doc_0043,health and medicine,health and medicine,1.0
+doc_0044,business and companies,business and companies,0.8139781
+doc_0045,health and medicine,health and medicine,0.8087962
+doc_0046,health and medicine,health and medicine,0.8303343
+doc_0047,education and school,technology and IT,0.8930793
+doc_0048,technology and IT,technology and IT,0.85983574
+doc_0049,health and medicine,health and medicine,0.9419951
+doc_0050,finance and banking,technology and IT,0.8407334
+doc_0051,finance and banking,finance and banking,0.68683213
+doc_0052,health and medicine,health and medicine,0.8934604
+doc_0053,health and medicine,health and medicine,0.9193125
+doc_0054,technology and IT,technology and IT,0.8643586
+doc_0055,jobs and workplace,jobs and workplace,0.8878989
+doc_0056,technology and IT,technology and IT,0.9537471
+doc_0057,health and medicine,health and medicine,0.9178196
+doc_0058,education and school,education and school,0.7886384
+doc_0059,education and school,education and school,0.8221588
+doc_0060,law and legal matters,law and legal matters,0.9333736
+doc_0061,law and legal matters,law and legal matters,0.83601296
+doc_0062,business and companies,business and companies,0.866869
+doc_0064,jobs and workplace,jobs and workplace,0.87203074
+doc_0068,finance and banking,finance and banking,0.68789554
+doc_0069,travel and transport,travel and transport,0.4514216
+doc_0070,health and medicine,health and medicine,0.86993533
+doc_0071,travel and transport,travel and transport,0.92827636
+doc_0072,technology and IT,technology and IT,0.8346526
+doc_0073,finance and banking,finance and banking,0.94138116
+doc_0074,health and medicine,finance and banking,0.8639851
+doc_0075,health and medicine,health and medicine,0.95345473
+doc_0076,technology and IT,technology and IT,0.99666107
+doc_0077,education and school,education and school,0.8834866
+doc_0079,health and medicine,health and medicine,0.9366674
+doc_0080,health and medicine,health and medicine,0.91843385
+doc_0081,health and medicine,health and medicine,0.8597502
+doc_0082,health and medicine,health and medicine,0.94206774
+doc_0083,education and school,education and school,0.7528794
+doc_0084,business and companies,business and companies,0.954007
+doc_0085,health and medicine,health and medicine,0.756076
+doc_0086,health and medicine,health and medicine,0.9141289
+doc_0087,technology and IT,technology and IT,0.9618794
+doc_0088,education and school,travel and transport,0.79576707
+doc_0089,jobs and workplace,jobs and workplace,0.7822661
+doc_0090,health and medicine,health and medicine,1.0
+doc_0091,health and medicine,law and legal matters,0.76082104
+doc_0092,health and medicine,health and medicine,0.6806273
+doc_0093,education and school,education and school,0.9171308
+doc_0094,jobs and workplace,jobs and workplace,0.99619645
+doc_0095,jobs and workplace,business and companies,0.68231905
+doc_0096,education and school,education and school,0.8807224
+doc_0097,health and medicine,health and medicine,0.6939892
+doc_0098,health and medicine,health and medicine,0.9383436
+doc_0099,finance and banking,business and companies,0.6349957
+doc_0100,finance and banking,finance and banking,0.8423991
+doc_0101,health and medicine,health and medicine,0.88298297
+doc_0102,education and school,education and school,0.8141954
+doc_0103,technology and IT,technology and IT,0.99999994
+doc_0104,business and companies,business and companies,0.74202037
+doc_0105,technology and IT,technology and IT,0.6796306
+doc_0106,finance and banking,finance and banking,0.7018712
+doc_0107,health and medicine,health and medicine,0.955336
+doc_0108,education and school,education and school,0.9259998
+doc_0109,business and companies,business and companies,0.6945053
+doc_0110,education and school,education and school,1.0000001
+doc_0111,finance and banking,law and legal matters,0.91530603
+doc_0112,travel and transport,law and legal matters,0.85619736
+doc_0113,education and school,education and school,0.83362556
+doc_0114,technology and IT,technology and IT,0.7526698
+doc_0115,technology and IT,technology and IT,0.88406026
+doc_0116,technology and IT,business and companies,0.54608595
+doc_0117,education and school,finance and banking,0.6291646
+doc_0118,law and legal matters,law and legal matters,0.5037915
+doc_0119,business and companies,health and medicine,0.97803116
+doc_0120,education and school,education and school,0.89155525
+doc_0121,education and school,education and school,0.670661
+doc_0122,education and school,education and school,0.850796
+doc_0123,finance and banking,finance and banking,0.9458159
+doc_0124,technology and IT,technology and IT,0.7651787
+doc_0125,business and companies,technology and IT,0.75944793
+doc_0126,health and medicine,travel and transport,0.8350266
+doc_0127,business and companies,education and school,0.9234157
+doc_0128,health and medicine,health and medicine,0.79698974
+doc_0129,law and legal matters,law and legal matters,0.7503643
+doc_0130,health and medicine,health and medicine,1.0000001
+doc_0131,business and companies,business and companies,0.89176756
+doc_0132,health and medicine,health and medicine,0.98467714
+doc_0133,health and medicine,health and medicine,1.0000001
+doc_0134,jobs and workplace,jobs and workplace,1.0000001
+doc_0135,business and companies,business and companies,0.8198217
+doc_0136,health and medicine,health and medicine,0.93031114
+doc_0137,finance and banking,finance and banking,0.8722205
+doc_0138,health and medicine,health and medicine,1.0000001
+doc_0140,business and companies,business and companies,0.798905
+doc_0141,finance and banking,finance and banking,0.62182564
+doc_0142,health and medicine,health and medicine,0.90185606
+doc_0143,health and medicine,health and medicine,0.7373303
+doc_0144,health and medicine,health and medicine,0.89861345
+doc_0145,health and medicine,technology and IT,0.91744506
+doc_0146,business and companies,business and companies,0.8143853
+doc_0147,business and companies,technology and IT,0.84698915
+doc_0148,travel and transport,travel and transport,0.8833918
+doc_0149,law and legal matters,law and legal matters,0.8491615
+doc_0150,education and school,technology and IT,0.92260474
+doc_0151,jobs and workplace,jobs and workplace,0.5469382
+doc_0152,business and companies,technology and IT,0.4667157
+doc_0153,technology and IT,technology and IT,0.9615385
+doc_0154,health and medicine,health and medicine,0.9224399
+doc_0155,health and medicine,technology and IT,0.74217355
+doc_0156,technology and IT,technology and IT,0.80365145
+doc_0157,travel and transport,travel and transport,0.96508807
+doc_0158,health and medicine,health and medicine,0.97897136
+doc_0159,finance and banking,finance and banking,0.91207516
+doc_0160,law and legal matters,law and legal matters,0.8521832
+doc_0161,education and school,education and school,0.80129653
+doc_0162,education and school,education and school,1.0
+doc_0163,health and medicine,health and medicine,0.94542944
+doc_0164,law and legal matters,law and legal matters,0.9246559
+doc_0165,finance and banking,finance and banking,0.93485796
+doc_0166,health and medicine,health and medicine,0.8778602
+doc_0167,finance and banking,finance and banking,0.9487701
+doc_0168,health and medicine,health and medicine,0.8225845
+doc_0169,education and school,education and school,0.8561461
+doc_0170,finance and banking,business and companies,0.50682366
+doc_0171,education and school,business and companies,0.78163224
+doc_0172,health and medicine,health and medicine,0.91596335
+doc_0173,education and school,education and school,0.8067989
+doc_0175,business and companies,business and companies,0.84633005
+doc_0176,law and legal matters,law and legal matters,0.92836
+doc_0177,education and school,education and school,0.8508366
+doc_0178,health and medicine,health and medicine,0.9447387
+doc_0179,travel and transport,travel and transport,0.901484
+doc_0180,education and school,education and school,0.73631096
+doc_0181,business and companies,technology and IT,0.8420979
+doc_0182,education and school,education and school,0.7410895
+doc_0183,technology and IT,technology and IT,0.9286494
+doc_0184,education and school,education and school,0.93781567
+doc_0185,technology and IT,technology and IT,0.9332386
+doc_0186,business and companies,business and companies,0.53713965
+doc_0187,technology and IT,technology and IT,1.0
+doc_0188,technology and IT,technology and IT,1.0
+doc_0189,technology and IT,technology and IT,0.53420234
+doc_0190,education and school,education and school,0.7261862
+doc_0191,finance and banking,finance and banking,0.86247647
+doc_0192,jobs and workplace,jobs and workplace,0.7322833
+doc_0193,health and medicine,technology and IT,0.92762625
+doc_0194,health and medicine,health and medicine,0.99245155
+doc_0195,education and school,education and school,0.8168627
+doc_0196,finance and banking,finance and banking,0.89869773
+doc_0197,law and legal matters,law and legal matters,0.7877825
+doc_0198,health and medicine,health and medicine,0.7882638
+doc_0199,law and legal matters,law and legal matters,0.90567875
+doc_0200,technology and IT,technology and IT,0.72502726
+doc_0201,jobs and workplace,jobs and workplace,0.8477293
+doc_0202,education and school,education and school,0.82989824
+doc_0203,education and school,education and school,0.7383779
+doc_0204,law and legal matters,law and legal matters,0.89732575
+doc_0205,health and medicine,health and medicine,0.870619
+doc_0206,law and legal matters,law and legal matters,0.7661258
+doc_0207,health and medicine,health and medicine,0.9368626
+doc_0208,education and school,law and legal matters,0.799006
+doc_0209,health and medicine,health and medicine,0.826998
+doc_0210,education and school,education and school,0.75861907
+doc_0211,health and medicine,health and medicine,0.97244847
+doc_0212,health and medicine,business and companies,0.8830259
+doc_0213,technology and IT,education and school,0.87288845
+doc_0214,law and legal matters,law and legal matters,0.96658766
+doc_0216,health and medicine,health and medicine,0.92366135
+doc_0217,education and school,education and school,0.79437345
+doc_0218,technology and IT,technology and IT,0.9810686
+doc_0219,finance and banking,health and medicine,0.7038471
+doc_0220,technology and IT,technology and IT,0.7909773
+doc_0221,travel and transport,travel and transport,0.9525751
+doc_0222,law and legal matters,law and legal matters,0.92592037
+doc_0223,law and legal matters,law and legal matters,0.4332281
+doc_0224,education and school,education and school,0.6548196
+doc_0225,technology and IT,technology and IT,0.91248226
+doc_0226,business and companies,business and companies,0.9139873
+doc_0227,law and legal matters,law and legal matters,0.9607743
+doc_0228,technology and IT,technology and IT,0.79536223
+doc_0229,business and companies,business and companies,0.8671836
+doc_0230,health and medicine,health and medicine,0.76801324
+doc_0231,law and legal matters,law and legal matters,0.97799575
+doc_0232,technology and IT,technology and IT,0.8891763
+doc_0233,education and school,education and school,0.8297056
+doc_0234,business and companies,health and medicine,0.8667947
+doc_0235,law and legal matters,law and legal matters,0.89598846
+doc_0236,law and legal matters,law and legal matters,1.0000001
+doc_0237,health and medicine,health and medicine,0.95891297
+doc_0238,travel and transport,travel and transport,0.8721192
+doc_0239,health and medicine,health and medicine,0.784202
+doc_0240,law and legal matters,law and legal matters,0.9392977
+doc_0241,law and legal matters,law and legal matters,0.86377084
+doc_0242,business and companies,business and companies,0.9465474
+doc_0243,technology and IT,technology and IT,0.9708618
+doc_0245,health and medicine,health and medicine,0.8759537
+doc_0246,jobs and workplace,jobs and workplace,0.9027531
+doc_0247,health and medicine,health and medicine,0.79799366
+doc_0248,education and school,education and school,0.97349256
+doc_0249,health and medicine,health and medicine,0.80922616
+doc_0251,health and medicine,health and medicine,0.8860482
+doc_0252,finance and banking,finance and banking,0.6840991
+doc_0253,health and medicine,technology and IT,0.99456096
+doc_0254,finance and banking,business and companies,0.82623863
+doc_0255,business and companies,business and companies,0.9953368
+doc_0256,health and medicine,health and medicine,1.0
+doc_0257,jobs and workplace,jobs and workplace,0.92484283
+doc_0258,education and school,education and school,0.9314079
+doc_0259,health and medicine,health and medicine,0.863127
+doc_0261,health and medicine,health and medicine,0.90399045
+doc_0262,health and medicine,health and medicine,0.8660746
+doc_0263,business and companies,business and companies,0.76162064
+doc_0264,education and school,education and school,0.87413526
+doc_0265,health and medicine,health and medicine,0.9752563
+doc_0266,health and medicine,health and medicine,0.85551924
+doc_0267,health and medicine,health and medicine,0.9906634
+doc_0268,business and companies,business and companies,0.9161897
+doc_0269,business and companies,business and companies,1.0
+doc_0270,health and medicine,health and medicine,0.9503354
+doc_0271,law and legal matters,law and legal matters,0.6291086
+doc_0272,education and school,education and school,0.8225329
+doc_0273,education and school,education and school,0.71535134
+doc_0274,health and medicine,travel and transport,0.84085155
+doc_0275,travel and transport,travel and transport,0.97088385
+doc_0276,health and medicine,health and medicine,0.9607208
+doc_0277,health and medicine,health and medicine,0.92711884
+doc_0278,health and medicine,health and medicine,0.79330856
+doc_0279,health and medicine,health and medicine,0.95097196
+doc_0280,education and school,education and school,0.88741624
+doc_0281,education and school,education and school,0.886639
+doc_0282,finance and banking,finance and banking,0.61642706
+doc_0283,technology and IT,technology and IT,0.64252293
+doc_0284,finance and banking,finance and banking,0.6313374
+doc_0285,law and legal matters,law and legal matters,0.87022686
+doc_0287,finance and banking,finance and banking,0.7773926
+doc_0288,education and school,education and school,0.8510891
+doc_0289,health and medicine,health and medicine,0.7845707
+doc_0290,technology and IT,technology and IT,0.9674349
+doc_0291,education and school,education and school,0.9964768
+doc_0292,finance and banking,finance and banking,0.7903914
+doc_0293,education and school,education and school,0.8144419
+doc_0294,business and companies,business and companies,0.49119908
+doc_0295,law and legal matters,law and legal matters,0.82994926
+doc_0296,technology and IT,technology and IT,0.9128437
+doc_0297,finance and banking,finance and banking,0.94559515
+doc_0298,technology and IT,technology and IT,0.5302801
+doc_0299,education and school,education and school,0.98193246
+doc_0300,health and medicine,health and medicine,0.7628714
+doc_0301,business and companies,business and companies,0.9294535
+doc_0302,business and companies,technology and IT,0.94425774
+doc_0303,education and school,education and school,0.78112596
+doc_0304,health and medicine,technology and IT,0.7210911
+doc_0305,technology and IT,technology and IT,0.8265825
+doc_0306,jobs and workplace,jobs and workplace,0.8388027
+doc_0307,health and medicine,health and medicine,0.92832476
+doc_0308,health and medicine,health and medicine,0.86066055
+doc_0309,technology and IT,technology and IT,0.9956076
+doc_0310,technology and IT,technology and IT,0.9048872
+doc_0311,jobs and workplace,jobs and workplace,0.8547398
+doc_0312,business and companies,business and companies,0.9335813
+doc_0313,health and medicine,health and medicine,0.7255461
+doc_0314,technology and IT,technology and IT,0.9077405
+doc_0315,law and legal matters,law and legal matters,0.82647705
+doc_0316,technology and IT,technology and IT,0.9326594
+doc_0317,technology and IT,technology and IT,0.87710494
+doc_0318,education and school,education and school,0.8945236
+doc_0319,law and legal matters,law and legal matters,0.59133947
+doc_0320,education and school,education and school,0.994427
+doc_0321,education and school,education and school,0.56377834
+doc_0322,business and companies,technology and IT,0.53383195
+doc_0324,finance and banking,education and school,0.91223073
+doc_0325,health and medicine,health and medicine,0.86115825
+doc_0326,law and legal matters,law and legal matters,0.8176191
+doc_0328,travel and transport,travel and transport,1.0
+doc_0329,education and school,education and school,0.99999994
+doc_0330,health and medicine,health and medicine,0.9542365
+doc_0331,travel and transport,travel and transport,0.7513577
+doc_0332,technology and IT,technology and IT,0.8939273
+doc_0333,law and legal matters,health and medicine,0.86213034
+doc_0334,finance and banking,finance and banking,0.8602483
+doc_0335,technology and IT,technology and IT,0.99600863
+doc_0336,business and companies,business and companies,0.7603184
+doc_0337,health and medicine,technology and IT,0.96925294
+doc_0338,travel and transport,travel and transport,0.9022734
+doc_0339,education and school,education and school,0.96620226
+doc_0340,health and medicine,health and medicine,0.885272
+doc_0341,technology and IT,technology and IT,0.8259335
+doc_0342,health and medicine,health and medicine,0.9349952
+doc_0343,health and medicine,health and medicine,0.9157367
+doc_0344,education and school,education and school,0.8541088
+doc_0345,technology and IT,technology and IT,0.8670969
+doc_0347,business and companies,health and medicine,0.9387193
+doc_0348,health and medicine,health and medicine,0.92944515
+doc_0349,law and legal matters,law and legal matters,0.8436166
+doc_0350,travel and transport,travel and transport,0.87074775
+doc_0351,education and school,education and school,0.6446025
+doc_0352,health and medicine,health and medicine,0.86511755
+doc_0353,business and companies,business and companies,0.6016845
+doc_0354,health and medicine,health and medicine,0.9662975
+doc_0355,travel and transport,travel and transport,0.9259093
+doc_0356,travel and transport,travel and transport,0.8745561
+doc_0357,travel and transport,travel and transport,0.78562045
+doc_0358,law and legal matters,law and legal matters,0.90705276
+doc_0359,travel and transport,travel and transport,0.854846
+doc_0361,technology and IT,jobs and workplace,0.83671546
+doc_0362,education and school,education and school,0.9182414
+doc_0363,education and school,education and school,0.9482434
+doc_0364,education and school,education and school,0.92552495
+doc_0365,finance and banking,finance and banking,0.76966214
+doc_0366,business and companies,technology and IT,0.6247914
+doc_0367,technology and IT,technology and IT,1.0000001
+doc_0368,education and school,education and school,0.8613185
+doc_0369,health and medicine,finance and banking,0.66082704
+doc_0370,education and school,education and school,0.7985026
+doc_0371,travel and transport,business and companies,0.4686429
+doc_0372,technology and IT,law and legal matters,0.72656435
+doc_0373,health and medicine,health and medicine,0.97732925
+doc_0374,travel and transport,travel and transport,0.6534126
+doc_0375,business and companies,technology and IT,0.78091896
+doc_0376,health and medicine,health and medicine,0.7555586
+doc_0378,technology and IT,technology and IT,0.8788357
+doc_0379,technology and IT,technology and IT,0.7557937
+doc_0380,health and medicine,health and medicine,0.86603963
+doc_0381,business and companies,business and companies,0.6996083
+doc_0382,health and medicine,health and medicine,0.8984922
+doc_0384,health and medicine,health and medicine,0.9101196
+doc_0385,finance and banking,finance and banking,0.8176187
+doc_0386,law and legal matters,law and legal matters,0.70397615
+doc_0387,technology and IT,technology and IT,0.7774581
+doc_0388,health and medicine,health and medicine,0.86343443
+doc_0389,education and school,education and school,0.88750935
+doc_0390,finance and banking,finance and banking,0.98426646
+doc_0391,health and medicine,technology and IT,0.68317485
+doc_0392,education and school,education and school,0.7180035
+doc_0393,finance and banking,finance and banking,1.0
+doc_0394,education and school,education and school,0.90166664
+doc_0396,law and legal matters,law and legal matters,0.8350513
+doc_0397,jobs and workplace,jobs and workplace,0.9255002
+doc_0399,finance and banking,finance and banking,0.7244653
+doc_0400,travel and transport,travel and transport,1.0
+doc_0401,health and medicine,health and medicine,0.84128046
+doc_0402,education and school,education and school,0.8784275
+doc_0403,health and medicine,finance and banking,0.8907186
+doc_0404,health and medicine,health and medicine,0.7533803
+doc_0405,travel and transport,travel and transport,0.88879627
+doc_0406,education and school,education and school,0.88451624
+doc_0407,education and school,education and school,0.6725173
+doc_0408,education and school,education and school,0.92532814
+doc_0409,education and school,education and school,0.9454515
+doc_0410,technology and IT,technology and IT,0.8894621
+doc_0411,law and legal matters,law and legal matters,0.90169615
+doc_0412,education and school,education and school,0.6991797
+doc_0413,travel and transport,travel and transport,0.8931688
+doc_0414,health and medicine,health and medicine,0.75116336
+doc_0415,health and medicine,health and medicine,0.8852834
+doc_0416,education and school,education and school,0.5957165
+doc_0417,health and medicine,health and medicine,0.84097016
+doc_0418,finance and banking,finance and banking,0.9650308
+doc_0419,business and companies,business and companies,0.95442176
+doc_0420,education and school,education and school,0.7548255
+doc_0421,law and legal matters,law and legal matters,0.89051235
+doc_0422,technology and IT,technology and IT,0.83014756
+doc_0424,technology and IT,technology and IT,1.0
+doc_0425,law and legal matters,law and legal matters,0.9264072
+doc_0426,health and medicine,health and medicine,0.7434641
+doc_0427,education and school,education and school,0.8590523
+doc_0428,law and legal matters,law and legal matters,0.7832996
+doc_0429,business and companies,business and companies,0.86656284
+doc_0430,health and medicine,health and medicine,0.8321061
+doc_0431,health and medicine,health and medicine,0.9468202
+doc_0432,travel and transport,travel and transport,0.8183254
+doc_0433,technology and IT,technology and IT,0.9839426
+doc_0434,health and medicine,health and medicine,1.0
+doc_0435,business and companies,business and companies,0.57963467
+doc_0436,health and medicine,health and medicine,1.0
+doc_0437,business and companies,business and companies,0.933616
+doc_0438,health and medicine,health and medicine,0.7419343
+doc_0439,jobs and workplace,jobs and workplace,0.9777534
+doc_0440,law and legal matters,law and legal matters,0.97184867
+doc_0441,jobs and workplace,business and companies,0.67527467
+doc_0442,education and school,education and school,0.73106503
+doc_0443,health and medicine,health and medicine,0.9526649
+doc_0444,education and school,education and school,0.9627646
+doc_0445,health and medicine,health and medicine,0.80308926
+doc_0446,jobs and workplace,jobs and workplace,0.81768453
+doc_0447,law and legal matters,law and legal matters,0.9199735
+doc_0448,technology and IT,business and companies,0.71395046
+doc_0449,education and school,education and school,0.88242185
+doc_0450,law and legal matters,business and companies,0.77194
+doc_0451,law and legal matters,law and legal matters,0.8996146
+doc_0452,business and companies,business and companies,0.74294347
+doc_0453,education and school,education and school,0.9250752
+doc_0454,education and school,education and school,0.86649716
+doc_0455,health and medicine,health and medicine,0.8417815
+doc_0457,law and legal matters,law and legal matters,0.9318447
+doc_0458,health and medicine,health and medicine,1.0000001
+doc_0459,health and medicine,health and medicine,0.6798051
+doc_0460,health and medicine,health and medicine,0.8615652
+doc_0461,education and school,education and school,0.8106944
+doc_0462,health and medicine,health and medicine,1.0
+doc_0463,education and school,education and school,0.65523064
+doc_0464,health and medicine,health and medicine,0.91277987
+doc_0465,business and companies,business and companies,0.67789185
+doc_0466,jobs and workplace,jobs and workplace,0.71128297
+doc_0467,jobs and workplace,jobs and workplace,0.94408625
+doc_0468,finance and banking,business and companies,0.753003
+doc_0469,health and medicine,health and medicine,0.91164356
+doc_0470,education and school,education and school,0.98129046
+doc_0471,business and companies,law and legal matters,0.77840745
+doc_0472,health and medicine,health and medicine,0.8685219
+doc_0473,health and medicine,health and medicine,0.9109012
+doc_0474,health and medicine,health and medicine,0.85173213
+doc_0475,education and school,education and school,0.8938871
+doc_0476,health and medicine,health and medicine,0.8349837
+doc_0477,technology and IT,technology and IT,0.95161647
+doc_0478,health and medicine,health and medicine,0.9872219
+doc_0479,business and companies,jobs and workplace,0.9449743
+doc_0480,law and legal matters,travel and transport,0.68900955
+doc_0481,business and companies,business and companies,0.663363
+doc_0482,finance and banking,finance and banking,1.0
+doc_0483,health and medicine,health and medicine,0.79522204
+doc_0484,education and school,education and school,0.8514737
+doc_0485,business and companies,business and companies,0.69006467
+doc_0486,health and medicine,health and medicine,0.7818478
+doc_0487,education and school,education and school,0.7754142
+doc_0488,education and school,education and school,0.9478921
+doc_0489,business and companies,business and companies,0.5940109
+doc_0491,technology and IT,technology and IT,0.7391989
+doc_0492,health and medicine,health and medicine,0.9023385
+doc_0493,health and medicine,health and medicine,0.9183563
+doc_0494,finance and banking,finance and banking,0.6878577
+doc_0495,business and companies,business and companies,0.7458943
+doc_0496,education and school,education and school,0.96289706
+doc_0497,health and medicine,health and medicine,0.8650178
+doc_0498,health and medicine,health and medicine,0.915379
+doc_0499,law and legal matters,law and legal matters,0.9415237
+doc_0500,health and medicine,health and medicine,0.944066
+doc_0501,health and medicine,health and medicine,0.95561945
+doc_0502,travel and transport,travel and transport,0.73171186
+doc_0503,education and school,education and school,0.9469029
+doc_0504,technology and IT,technology and IT,0.8122426
+doc_0505,health and medicine,health and medicine,0.9304602
+doc_0506,business and companies,business and companies,0.98291725
+doc_0507,finance and banking,finance and banking,0.9379622
+doc_0508,health and medicine,health and medicine,0.86012685
+doc_0509,business and companies,business and companies,0.79713595
+doc_0510,business and companies,business and companies,0.87080765
+doc_0511,education and school,business and companies,0.83860445
+doc_0512,technology and IT,technology and IT,1.0
+doc_0513,health and medicine,health and medicine,0.80889595
+doc_0514,health and medicine,health and medicine,0.6746611
+doc_0515,health and medicine,health and medicine,0.81700397
+doc_0516,law and legal matters,technology and IT,0.868951
+doc_0517,law and legal matters,law and legal matters,0.989766
+doc_0518,health and medicine,health and medicine,0.734797
+doc_0519,finance and banking,finance and banking,0.7419114
+doc_0520,health and medicine,health and medicine,0.91098785
+doc_0521,health and medicine,health and medicine,0.9759687
+doc_0522,finance and banking,finance and banking,0.98433864
+doc_0523,education and school,education and school,0.6825944
+doc_0524,health and medicine,health and medicine,0.7638023
+doc_0527,health and medicine,technology and IT,0.8136294
+doc_0528,law and legal matters,education and school,0.86965406
+doc_0530,education and school,education and school,1.0
+doc_0531,finance and banking,finance and banking,1.0000001
+doc_0532,health and medicine,health and medicine,0.89093286
+doc_0535,health and medicine,health and medicine,0.9509353
+doc_0536,business and companies,law and legal matters,0.9403539
+doc_0537,education and school,education and school,0.7858337
+doc_0538,finance and banking,finance and banking,0.97623396
+doc_0539,health and medicine,health and medicine,0.9690275
+doc_0540,finance and banking,finance and banking,0.97525454
+doc_0541,finance and banking,finance and banking,0.9566051
+doc_0542,technology and IT,technology and IT,0.7729876
+doc_0543,health and medicine,health and medicine,0.8227511
+doc_0544,law and legal matters,law and legal matters,0.98496413
+doc_0545,education and school,education and school,0.991501
+doc_0546,health and medicine,health and medicine,1.0
+doc_0547,health and medicine,health and medicine,0.9928756
+doc_0548,business and companies,business and companies,0.96481204
+doc_0549,education and school,jobs and workplace,0.7476298
+doc_0550,health and medicine,health and medicine,0.7440782
+doc_0551,business and companies,business and companies,0.90782154
+doc_0552,education and school,education and school,0.76647913
+doc_0553,education and school,education and school,0.60238755
+doc_0554,business and companies,business and companies,0.9234063
+doc_0555,health and medicine,health and medicine,0.9611336
+doc_0556,health and medicine,health and medicine,0.87398064
+doc_0557,education and school,education and school,0.84414726
+doc_0558,law and legal matters,law and legal matters,0.5442449
+doc_0559,law and legal matters,law and legal matters,0.7584796
+doc_0560,education and school,business and companies,0.64006066
+doc_0561,finance and banking,finance and banking,0.9409547
+doc_0562,education and school,education and school,0.8619346
+doc_0563,education and school,education and school,0.90216255
+doc_0564,technology and IT,technology and IT,0.7834721
+doc_0565,education and school,education and school,0.82289606
+doc_0566,education and school,education and school,0.89414513
+doc_0567,business and companies,business and companies,0.894501
+doc_0568,business and companies,business and companies,0.8418919
+doc_0569,finance and banking,finance and banking,1.0000001
+doc_0571,travel and transport,travel and transport,0.8722006
+doc_0572,business and companies,education and school,0.65840864
+doc_0573,education and school,education and school,0.6529696
+doc_0574,jobs and workplace,finance and banking,0.79201746
+doc_0575,education and school,education and school,0.85056114
+doc_0576,education and school,education and school,0.78118795
+doc_0577,health and medicine,health and medicine,0.78418136
+doc_0579,business and companies,health and medicine,0.751058
+doc_0580,health and medicine,health and medicine,0.96297216
+doc_0581,health and medicine,health and medicine,0.95048124
+doc_0582,travel and transport,law and legal matters,0.9166555
+doc_0583,health and medicine,health and medicine,0.7495537
+doc_0584,education and school,education and school,0.67934436
+doc_0585,health and medicine,health and medicine,0.97938555
+doc_0586,technology and IT,technology and IT,0.93616056
+doc_0587,health and medicine,health and medicine,0.92142695
+doc_0588,education and school,education and school,0.9609875
+doc_0589,technology and IT,technology and IT,0.9075341
+doc_0590,travel and transport,travel and transport,0.90682304
+doc_0591,health and medicine,health and medicine,0.81594193
+doc_0592,business and companies,finance and banking,0.86889446
+doc_0593,education and school,education and school,0.92545474
+doc_0594,law and legal matters,law and legal matters,0.96808493
+doc_0597,technology and IT,technology and IT,0.87196314
+doc_0598,health and medicine,health and medicine,0.64665717
+doc_0599,technology and IT,technology and IT,0.8932241
+doc_0600,health and medicine,health and medicine,0.865257
+doc_0601,finance and banking,finance and banking,0.908779
+doc_0602,health and medicine,health and medicine,0.818685
+doc_0603,education and school,education and school,0.8758062
+doc_0605,business and companies,business and companies,0.7999839
+doc_0606,jobs and workplace,jobs and workplace,0.926607
+doc_0607,business and companies,business and companies,0.9117578
+doc_0608,business and companies,business and companies,0.8571962
+doc_0609,health and medicine,health and medicine,0.70330924
+doc_0611,health and medicine,health and medicine,0.64252394
+doc_0612,health and medicine,health and medicine,0.86352634
+doc_0613,finance and banking,finance and banking,0.90686786
+doc_0614,health and medicine,health and medicine,0.99085057
+doc_0615,jobs and workplace,jobs and workplace,0.924294
+doc_0616,health and medicine,health and medicine,0.94634163
+doc_0617,education and school,education and school,0.83426356
+doc_0618,jobs and workplace,jobs and workplace,0.7270726
+doc_0619,business and companies,business and companies,0.9019828
+doc_0620,law and legal matters,law and legal matters,0.89296925
+doc_0623,health and medicine,health and medicine,0.9804588
+doc_0624,education and school,education and school,0.79572356
+doc_0625,finance and banking,finance and banking,0.8927798
+doc_0626,health and medicine,health and medicine,1.0
+doc_0627,education and school,education and school,0.8858205
+doc_0628,education and school,education and school,1.0
+doc_0629,health and medicine,health and medicine,0.8411323
+doc_0630,health and medicine,health and medicine,0.88821024
+doc_0631,health and medicine,health and medicine,0.8556315
+doc_0632,health and medicine,health and medicine,0.8557019
+doc_0633,jobs and workplace,jobs and workplace,0.59948915
+doc_0634,health and medicine,health and medicine,0.8565405
+doc_0636,health and medicine,health and medicine,0.94532126
+doc_0638,health and medicine,health and medicine,0.7693747
+doc_0639,jobs and workplace,jobs and workplace,0.7576661
+doc_0640,health and medicine,health and medicine,0.8609445
+doc_0641,finance and banking,finance and banking,0.95340306
+doc_0642,law and legal matters,jobs and workplace,0.81298053
+doc_0643,health and medicine,health and medicine,0.8296673
+doc_0644,education and school,education and school,0.9760736
+doc_0645,health and medicine,health and medicine,0.72511
+doc_0646,technology and IT,technology and IT,0.9415326
+doc_0647,education and school,education and school,0.8768124
+doc_0648,finance and banking,finance and banking,0.87433946
+doc_0649,education and school,education and school,0.7311263
+doc_0650,business and companies,business and companies,0.9295813
+doc_0651,technology and IT,technology and IT,1.0
+doc_0652,finance and banking,finance and banking,0.8902938
+doc_0653,education and school,education and school,0.79935515
+doc_0654,technology and IT,technology and IT,0.990353
+doc_0655,finance and banking,finance and banking,0.8221763
+doc_0656,health and medicine,health and medicine,0.7499293
+doc_0657,education and school,education and school,0.81117964
+doc_0659,travel and transport,travel and transport,0.70963013
+doc_0660,business and companies,business and companies,0.88717103
+doc_0661,education and school,education and school,0.9952378
+doc_0662,business and companies,jobs and workplace,0.95613885
+doc_0663,health and medicine,health and medicine,0.7309004
+doc_0664,education and school,education and school,0.70536256
+doc_0665,education and school,education and school,0.84371924
+doc_0666,law and legal matters,law and legal matters,0.60432386
+doc_0668,business and companies,business and companies,0.97408617
+doc_0669,health and medicine,health and medicine,0.9086503
+doc_0670,health and medicine,health and medicine,0.99999994
+doc_0671,health and medicine,health and medicine,0.9708009
+doc_0672,business and companies,technology and IT,0.6881628
+doc_0673,law and legal matters,law and legal matters,0.8890747
+doc_0674,travel and transport,travel and transport,0.7327452
+doc_0675,jobs and workplace,jobs and workplace,0.9340858
+doc_0676,health and medicine,health and medicine,0.9530811
+doc_0677,education and school,education and school,0.79515094
+doc_0678,education and school,education and school,0.9749838
+doc_0679,health and medicine,health and medicine,0.805225
+doc_0680,health and medicine,health and medicine,0.81686634
+doc_0681,law and legal matters,law and legal matters,0.9140086
+doc_0682,health and medicine,health and medicine,0.85337734
+doc_0683,law and legal matters,law and legal matters,0.8293389
+doc_0684,finance and banking,finance and banking,0.91657484
+doc_0685,technology and IT,technology and IT,0.91833115
+doc_0686,law and legal matters,law and legal matters,0.8039346
+doc_0687,health and medicine,health and medicine,0.9248358
+doc_0688,health and medicine,health and medicine,0.982746
+doc_0689,law and legal matters,business and companies,0.530964
+doc_0690,education and school,education and school,0.92994374
+doc_0691,law and legal matters,technology and IT,0.6678406
+doc_0693,business and companies,business and companies,0.8680481
+doc_0694,business and companies,business and companies,0.6664016
+doc_0695,business and companies,business and companies,0.96040994
+doc_0697,finance and banking,finance and banking,0.9654715
+doc_0698,health and medicine,health and medicine,1.0
+doc_0699,business and companies,business and companies,0.6250248
+doc_0700,health and medicine,health and medicine,0.83049214
+doc_0701,jobs and workplace,jobs and workplace,0.88511515
+doc_0702,health and medicine,health and medicine,0.95062584
+doc_0703,education and school,education and school,0.97392285
+doc_0704,jobs and workplace,jobs and workplace,1.0
+doc_0705,health and medicine,health and medicine,0.87640643
+doc_0706,health and medicine,health and medicine,0.79872704
+doc_0707,health and medicine,health and medicine,0.8888812
+doc_0708,health and medicine,technology and IT,0.8704661
+doc_0709,health and medicine,health and medicine,0.82292926
+doc_0710,health and medicine,health and medicine,0.9742858
+doc_0711,technology and IT,technology and IT,0.8972678
+doc_0712,health and medicine,business and companies,0.74396783
+doc_0713,technology and IT,business and companies,0.81430787
+doc_0714,technology and IT,technology and IT,0.9558972
+doc_0715,finance and banking,finance and banking,0.80317897
+doc_0716,finance and banking,finance and banking,0.98473495
+doc_0717,education and school,business and companies,0.48393136
+doc_0718,business and companies,business and companies,0.9784267
+doc_0719,business and companies,business and companies,0.8249333
+doc_0720,business and companies,business and companies,0.94462883
+doc_0722,education and school,education and school,0.6859833
+doc_0723,education and school,education and school,1.0
+doc_0724,law and legal matters,law and legal matters,0.97323895
+doc_0725,jobs and workplace,business and companies,0.5536394
+doc_0726,jobs and workplace,jobs and workplace,0.91436744
+doc_0727,jobs and workplace,jobs and workplace,0.6709673
+doc_0728,law and legal matters,law and legal matters,0.9000211
+doc_0729,jobs and workplace,jobs and workplace,1.0
+doc_0730,health and medicine,health and medicine,0.75599277
+doc_0731,law and legal matters,law and legal matters,0.6997267
+doc_0732,law and legal matters,law and legal matters,0.86184484
+doc_0733,education and school,education and school,0.7512851
+doc_0734,health and medicine,health and medicine,0.870782
+doc_0735,finance and banking,finance and banking,0.7192277
+doc_0736,travel and transport,travel and transport,0.72813797
+doc_0737,health and medicine,health and medicine,0.87337196
+doc_0738,technology and IT,technology and IT,0.65491045
+doc_0739,law and legal matters,law and legal matters,0.9042003
+doc_0740,law and legal matters,law and legal matters,0.67575467
+doc_0742,jobs and workplace,jobs and workplace,0.6304312
+doc_0743,health and medicine,health and medicine,0.58058214
+doc_0744,law and legal matters,law and legal matters,0.92277884
+doc_0745,education and school,travel and transport,0.88196707
+doc_0747,health and medicine,health and medicine,0.83654904
+doc_0748,education and school,jobs and workplace,0.8142073
+doc_0749,health and medicine,health and medicine,0.9925313
+doc_0750,health and medicine,health and medicine,0.8928093
+doc_0751,business and companies,business and companies,0.93359303
+doc_0752,law and legal matters,law and legal matters,0.8027712
+doc_0753,finance and banking,finance and banking,0.6868927
+doc_0754,education and school,education and school,1.0000001
+doc_0755,health and medicine,health and medicine,0.8404664
+doc_0756,technology and IT,technology and IT,0.6716881
+doc_0757,health and medicine,health and medicine,1.0
+doc_0758,education and school,education and school,0.7522929
+doc_0759,education and school,education and school,0.8378786
+doc_0761,education and school,education and school,0.73502356
+doc_0762,health and medicine,health and medicine,0.9395849
+doc_0763,education and school,education and school,0.95378494
+doc_0764,business and companies,business and companies,0.7353184
+doc_0765,education and school,education and school,0.76000714
+doc_0766,business and companies,business and companies,0.96830094
+doc_0767,business and companies,business and companies,0.40964216
+doc_0768,jobs and workplace,jobs and workplace,1.0
+doc_0769,education and school,education and school,0.81925905
+doc_0770,health and medicine,health and medicine,0.7922657
+doc_0771,travel and transport,travel and transport,0.5773412
+doc_0772,jobs and workplace,jobs and workplace,0.8829434
+doc_0773,education and school,education and school,0.88935417
+doc_0774,law and legal matters,law and legal matters,1.0
+doc_0775,law and legal matters,law and legal matters,0.92918193
+doc_0776,law and legal matters,law and legal matters,0.8700324
+doc_0777,business and companies,business and companies,0.8452451
+doc_0778,jobs and workplace,jobs and workplace,0.91616917
+doc_0779,law and legal matters,law and legal matters,0.5951204
+doc_0780,business and companies,business and companies,0.5306742
+doc_0781,education and school,education and school,0.93905187
+doc_0782,technology and IT,technology and IT,0.93349004
+doc_0783,law and legal matters,education and school,0.58314055
+doc_0784,health and medicine,health and medicine,0.942606
+doc_0785,business and companies,business and companies,0.9376961
+doc_0786,law and legal matters,law and legal matters,0.76795703
+doc_0787,technology and IT,business and companies,0.9790099
+doc_0788,health and medicine,business and companies,0.63436234
+doc_0789,health and medicine,health and medicine,0.84108096
+doc_0790,education and school,jobs and workplace,0.7587472
+doc_0791,health and medicine,education and school,0.781278
+doc_0792,health and medicine,health and medicine,0.64113796
+doc_0793,jobs and workplace,jobs and workplace,0.95451933
+doc_0794,finance and banking,finance and banking,0.95503354
+doc_0795,law and legal matters,law and legal matters,0.61638993
+doc_0797,health and medicine,health and medicine,0.6775161
+doc_0798,health and medicine,health and medicine,0.9440924
+doc_0799,education and school,education and school,0.75298786
