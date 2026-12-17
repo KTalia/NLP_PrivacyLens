@@ -15,6 +15,8 @@ PATTERNS = [
     ("DATE",  "date_num",   re.compile(r"\b\d{1,2}([/.-])\d{1,2}\1\d{4}\b")),
     ("DATE",  "date_mdy",   re.compile(rf"\b{MONTH}\.?\s+\d{{1,2}}(?:st|nd|rd|th)?,?\s+\d{{4}}\b")),
     ("DATE",  "date_dmy",   re.compile(rf"\b\d{{1,2}}(?:st|nd|rd|th)?\s+{MONTH}\b(?:,?\s+\d{{4}}\b)?")),
+    ("LOCATION", "gps",       re.compile(r"\[-?\d{1,3}\.\d+,\s*-?\d{1,3}\.\d+\]")),
+    ("LOCATION", "apt_suite", re.compile(r"\b(?:Apt\.?|Suite|Unit)\s+\d+\b")),
     ("ID",    "iban",       re.compile(r"\b[A-Z]{2}\d{2}[A-Z0-9]{10,30}\b")),
     ("ID",    "eth_wallet", re.compile(r"\b0x[a-fA-F0-9]{40}\b")),
     ("ID",    "btc_ltc",    re.compile(r"\b[13LM][A-Za-z0-9]{25,40}\b")),
