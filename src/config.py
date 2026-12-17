@@ -13,7 +13,7 @@ ANONYMISE_MODE = "placeholder"   # "placeholder" (required) or "pseudonym" (opti
 FAKER_SEED = 42                  # so the fake names are the same on every run
 
 NER_MODEL = "dslim/bert-base-NER"
-NER_THRESHOLD = 0.7  # placeholder – will be choosen in the dev set (0.5 / 0.7 / 0.9)
+NER_THRESHOLD = 0.7   # chosen on the dev set: 0.5 added only FPs, 0.9 lost PERSON/LOCATION recall
 
 # ai4privacy has 56 fine-grained labels -> mapped to 9 PII types (7 from the brief + URL, IP).
 

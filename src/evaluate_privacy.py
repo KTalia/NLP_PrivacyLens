@@ -1,0 +1,94 @@
+"""Stage 5a – Privacy evaluation: did we find (and therefore remove) the personal data?
+
+Matching rule (brief, section 7.1): a predicted span is correct if it OVERLAPS a gold span.
+- Type-agnostic: any overlap counts ("was it PII at all?").
+- Type-aware:    overlap AND the same type ("was the type correct?").
+Gold spans of type OUT_OF_SCOPE are not scored. A prediction that only overlaps
+out-of-scope gold is ignored (it is not a mistake to mask data the dataset calls PII).
+"""
+import pandas as pd
+from src import config
+
+
+def _overlaps(a, b):
+    return a["start"] < b["end"] and b["start"] < a["end"]
+
+
+def match(df, pred_col):
+    """One row per gold span and one row per predicted span, with match results."""
+    gold_rows, pred_rows = [], []
+    for _, r in df.iterrows():
+        gold = list(r["gold_spans"])
+        in_scope = [g for g in gold if g["type"] != config.OUT_OF_SCOPE]
+        preds = list(r[pred_col])
+
+        for g in in_scope:
+            hits = [p for p in preds if _overlaps(p, g)]
+            gold_rows.append({
+                "doc_id": r["doc_id"], "type": g["type"], "label": g["label"],
+                "text": r["text"][g["start"]:g["end"]],
+                "found": bool(hits),                                    # type-agnostic
+                "found_same_type": any(p["type"] == g["type"] for p in hits),   # type-aware
+            })
+
+        for p in preds:
+            hits = [g for g in in_scope if _overlaps(p, g)]
+            if hits:
+                status = "TP"
+            elif any(_overlaps(p, g) for g in gold):   # only overlaps out-of-scope gold
+                status = "IGNORED"
+            else:
+                status = "FP"
+            pred_rows.append({
+                "doc_id": r["doc_id"], "type": p["type"], "source": p.get("source", ""),
+                "rule": p.get("rule", ""), "text": r["text"][p["start"]:p["end"]],
+                "status": status,
+                "same_type": any(g["type"] == p["type"] for g in hits),
+            })
+    return pd.DataFrame(gold_rows), pd.DataFrame(pred_rows)
+
+
+def _prf(tp_pred, n_pred, tp_gold, n_gold):
+    precision = tp_pred / n_pred if n_pred else 0.0
+    recall = tp_gold / n_gold if n_gold else 0.0
+    f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
+    return precision, recall, f1
+
+
+def scores(df, pred_col):
+    """Overall precision, recall, F1 (type-agnostic and type-aware) and document leak rate."""
+    gold, pred = match(df, pred_col)
+    scored = pred[pred["status"] != "IGNORED"] if len(pred) else pred
+    n_pred = len(scored)
+
+    p, r, f = _prf((scored["status"] == "TP").sum() if n_pred else 0, n_pred,
+                   gold["found"].sum(), len(gold))
+    pt, rt, ft = _prf(scored["same_type"].sum() if n_pred else 0, n_pred,
+                      gold["found_same_type"].sum(), len(gold))
+
+    leaked_docs = gold.loc[~gold["found"], "doc_id"].nunique()
+    return pd.Series({
+        "precision": p, "recall": r, "f1": f,
+        "precision (type-aware)": pt, "recall (type-aware)": rt, "f1 (type-aware)": ft,
+        "doc leak rate": leaked_docs / len(df),
+        "gold items": len(gold), "predicted spans": n_pred,
+        "false positives": int((scored["status"] == "FP").sum()) if n_pred else 0,
+        "missed (false negatives)": int((~gold["found"]).sum()),
+    })
+
+
+def recall_per_type(df, pred_col):
+    """Gold count and recall per PII type (Table B)."""
+    gold, _ = match(df, pred_col)
+    table = gold.groupby("type").agg(gold_items=("found", "size"),
+                                     recall=("found", "mean"),
+                                     recall_type_aware=("found_same_type", "mean"))
+    return table.reindex([t for t in config.PII_TYPES if t in table.index])
+
+
+def errors(df, pred_col):
+    """Missed gold items (false negatives) and false positives, for the error analysis."""
+    gold, pred = match(df, pred_col)
+    fn = gold[~gold["found"]][["doc_id", "type", "label", "text"]]
+    fp = pred[pred["status"] == "FP"][["doc_id", "type", "source", "rule", "text"]] if len(pred) else pred
+    return fn, fp

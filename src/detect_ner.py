@@ -17,7 +17,7 @@ def load_model():
     global _ner
     if _ner is None:
         _ner = pipeline("token-classification", model=config.NER_MODEL,
-                        aggregation_strategy="first",                       # merge B-/I- tokens into whole spans
+                        aggregation_strategy= "first",                       # merge B-/I- tokens into whole spans
                         device=0 if torch.cuda.is_available() else -1)      # 0 = GPU, -1 = CPU
     return _ner
 
