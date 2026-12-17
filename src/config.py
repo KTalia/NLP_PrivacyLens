@@ -15,6 +15,16 @@ FAKER_SEED = 42                  # so the fake names are the same on every run
 NER_MODEL = "dslim/bert-base-NER"
 NER_THRESHOLD = 0.7   # chosen on the dev set: 0.5 added only FPs, 0.9 lost PERSON/LOCATION recall
 
+# Utility evaluation (Stage 5b)
+UTILITY_CLASSIFIER = "facebook/bart-large-mnli"          # zero-shot topic classifier
+TOPIC_LABELS = ["finance and banking", "health and medicine", "technology and IT",
+                "law and legal matters", "education and school", "jobs and workplace",
+                "business and companies", "travel and transport"]
+TOPIC_TEMPLATE = "This text is about {}."
+EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+
+
+
 # ai4privacy has 56 fine-grained labels -> mapped to 9 PII types (7 from the brief + URL, IP).
 
 LABEL_MAP = {
