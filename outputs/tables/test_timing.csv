@@ -1,11 +1,11 @@
 stage,seconds,documents,docs_per_second,device
-ingest,0.014,800,56458.9,NVIDIA GeForce RTX 4050 Laptop GPU
-clean & profile,0.569,800,1407.2,NVIDIA GeForce RTX 4050 Laptop GPU
-regex detection,0.108,750,6949.7,NVIDIA GeForce RTX 4050 Laptop GPU
-NER model loading,2.372,0,,NVIDIA GeForce RTX 4050 Laptop GPU
-NER detection,4.493,750,166.9,NVIDIA GeForce RTX 4050 Laptop GPU
-combine spans,0.002,750,493258.8,NVIDIA GeForce RTX 4050 Laptop GPU
-anonymise,0.002,750,348027.8,NVIDIA GeForce RTX 4050 Laptop GPU
-privacy evaluation,0.194,750,3872.5,NVIDIA GeForce RTX 4050 Laptop GPU
-utility models loading,6.877,0,,NVIDIA GeForce RTX 4050 Laptop GPU
-utility evaluation,116.214,750,6.5,NVIDIA GeForce RTX 4050 Laptop GPU
+ingest,0.015,800,52920.6,NVIDIA GeForce RTX 4050 Laptop GPU
+clean & profile,0.349,800,2294.2,NVIDIA GeForce RTX 4050 Laptop GPU
+regex detection,0.05,750,15091.5,NVIDIA GeForce RTX 4050 Laptop GPU
+NER model loading,2.387,0,,NVIDIA GeForce RTX 4050 Laptop GPU
+NER detection,3.718,750,201.7,NVIDIA GeForce RTX 4050 Laptop GPU
+combine spans,0.002,750,472232.7,NVIDIA GeForce RTX 4050 Laptop GPU
+anonymise,0.002,750,353290.3,NVIDIA GeForce RTX 4050 Laptop GPU
+privacy evaluation,0.182,750,4131.1,NVIDIA GeForce RTX 4050 Laptop GPU
+utility models loading,4.722,0,,NVIDIA GeForce RTX 4050 Laptop GPU
+utility evaluation,115.865,750,6.5,NVIDIA GeForce RTX 4050 Laptop GPU
