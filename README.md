@@ -1,4 +1,4 @@
-# 🛡️PrivacyLens
+# 🛡️ PrivacyLens
 
 PII anonymisation with Hugging Face - course project for DS 509 Natural Language Processing (IBU Skopje).
 
