@@ -12,6 +12,8 @@ It then checks how much personal data was removed (privacy) and whether the text
 
 **Data:** 800 documents from `ai4privacy/pii-masking-200k`, split into 50 development and 750 test documents (seed 42).
 
+> **Note:** This is a course project for educational purposes only.
+
 ## Install
 
 Steps for Windows PowerShell. On Linux or macOS, use `source .venv/bin/activate` instead of the activation line.
