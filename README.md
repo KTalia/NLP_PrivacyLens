@@ -49,7 +49,7 @@ python run_pipeline.py               # final run on the 750 test documents
 
 The first run downloads the models (about 2 GB). The development run also saves the NER threshold comparison, the detector comparison and the summary of the manual label check.
 
-You can also run the same steps one by one in `notebooks/run_pipeline.ipynb`.
+You can also run the same steps one by one on the 50 development documents in [`notebooks/run_pipeline.ipynb`](notebooks/run_pipeline.ipynb).
 
 ## Where the results are saved
 
@@ -68,7 +68,7 @@ NLP_PrivacyLens/
 ├── run_pipeline.py      ← start here: runs the whole pipeline
 ├── requirements.txt
 ├── src/                 ← one file per pipeline stage
-├── notebooks/           ← the same pipeline, step by step
+├── notebooks/           ← development notebook: the pipeline step by step on the dev set
 ├── data/                ← data split and manual check
 └── outputs/             ← tables, charts and anonymised text
 ```
