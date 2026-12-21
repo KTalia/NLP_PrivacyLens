@@ -1,4 +1,4 @@
-# PrivacyLens
+# 🛡️PrivacyLens
 
 PII anonymisation with Hugging Face - course project for DS 509 Natural Language Processing (IBU Skopje).
 
@@ -53,29 +53,36 @@ You can also run the same steps one by one in `notebooks/run_pipeline.ipynb`.
 
 | What | Where |
 |---|---|
-| Development / test split | `data/processed/` |
-| Manual check of the gold labels | `data/annotated/dev_handcheck.csv` |
-| Anonymised documents | `outputs/anonymised/` |
-| Result tables (privacy, utility, timing, errors) | `outputs/tables/` |
-| Charts | `outputs/charts/` |
+| Development / test split | [`data/processed/`](data/processed/) |
+| Manual check of the gold labels | [`data/annotated/dev_handcheck.csv`](data/annotated/dev_handcheck.csv) |
+| Anonymised documents | [`outputs/anonymised/`](outputs/anonymised/) |
+| Result tables (privacy, utility, timing, errors) | [`outputs/tables/`](outputs/tables/) |
+| Charts | [`outputs/charts/`](outputs/charts/) |
 
 ## Project structure
 
 ```
-run_pipeline.py      one entry point for the whole pipeline
-src/                 one file per pipeline stage
-  config.py          all settings (paths, models, seed, threshold)
-  ingest.py          1. load and sample the data
-  clean.py           2. clean and profile the data
-  detect_rules.py    3a. regex detector
-  detect_ner.py      3b. NER detector
-  detect_combined.py 3c. combined detector
-  anonymise.py       4. replace personal data with placeholders
-  evaluate_privacy.py  5a. precision, recall, F1, leak rate
-  evaluate_utility.py  5b. topic agreement and cosine similarity
-  handcheck.py       manual check of the gold labels
-  pipeline.py        6. runs all stages and saves the outputs
-notebooks/           the same pipeline step by step
-data/                data split and manual check
-outputs/             tables, charts and anonymised text
+NLP_PrivacyLens/
+├── run_pipeline.py      ← start here: runs the whole pipeline
+├── requirements.txt
+├── src/                 ← one file per pipeline stage
+├── notebooks/           ← the same pipeline, step by step
+├── data/                ← data split and manual check
+└── outputs/             ← tables, charts and anonymised text
 ```
+
+The pipeline has six stages. Each one is a separate file in [`src/`](src/):
+
+| Stage | File | What it does |
+|---|---|---|
+| 1. Ingest | [`ingest.py`](src/ingest.py) | Loads the dataset and takes the 800-document sample |
+| 2. Clean | [`clean.py`](src/clean.py) | Cleans the text and makes the data profile |
+| 3. Detect | [`detect_rules.py`](src/detect_rules.py) | Regex detector |
+| | [`detect_ner.py`](src/detect_ner.py) | NER detector |
+| | [`detect_combined.py`](src/detect_combined.py) | Combines both detectors |
+| 4. Anonymise | [`anonymise.py`](src/anonymise.py) | Replaces personal data with placeholders |
+| 5. Evaluate | [`evaluate_privacy.py`](src/evaluate_privacy.py) | Precision, recall, F1 and leak rate |
+| | [`evaluate_utility.py`](src/evaluate_utility.py) | Topic agreement and cosine similarity |
+| 6. Store | [`pipeline.py`](src/pipeline.py) | Runs all stages and saves the results |
+
+Other files: [`config.py`](src/config.py) holds all settings (paths, models, seed, threshold), and [`handcheck.py`](src/handcheck.py) handles the manual check of the gold labels.
