@@ -3,13 +3,14 @@ from src import config
 
 
 def placeholder(span):
+    """The text that replaces a span, e.g. [PERSON] or [ID]."""
     return f"[{span['type']}]"
 
 
 def anonymise_text(text, spans):
     """Replace spans right-to-left, so earlier positions stay valid while the text changes length."""
     for s in sorted(spans, key=lambda s: s["start"], reverse=True):
-        text = text[:s["start"]] + placeholder(s) + text[s["end"]:]
+        text = text[:s["start"]] + placeholder(s) + text[s["end"]:]   # text before + [TYPE] + text after
     return text
 
 
@@ -26,5 +27,5 @@ def save(df, name, out_col="anonymised"):
     """Save doc_id, original and anonymised text to outputs/anonymised/<name>.csv."""
     path = config.OUTPUT_DIR / "anonymised" / f"{name}.csv"
     path.parent.mkdir(parents=True, exist_ok=True)
-    df[["doc_id", "text", out_col]].to_csv(path, index=False, encoding="utf-8-sig")
+    df[["doc_id", "text", out_col]].to_csv(path, index=False, encoding="utf-8-sig")   # utf-8-sig: opens correctly in Excel
     return path

@@ -12,14 +12,15 @@ import torch
 from src import (config, ingest, clean, detect_rules, detect_ner, detect_combined,
                  anonymise, evaluate_privacy as ev, evaluate_utility as ut)
 
+# The three systems that are compared: name in the tables -> column with its spans.
 SYSTEMS = {"regex": "regex_spans", "NER": "ner_spans", "combined": "combined_spans"}
 
 
 @contextmanager
 def timed(rows, stage, n_docs):
     """Measure how long the code inside the 'with' block takes."""
-    t0 = time.perf_counter()
-    yield
+    t0 = time.perf_counter()                 # start the clock
+    yield                                    # the code inside the 'with' block runs here
     seconds = time.perf_counter() - t0
     rows.append({"stage": stage, "seconds": round(seconds, 3), "documents": n_docs,
                  "docs_per_second": round(n_docs / seconds, 1) if seconds > 0 and n_docs else None})
@@ -28,20 +29,20 @@ def timed(rows, stage, n_docs):
 def run(split="test", save=True):
     """Run all stages on one split ('test' for final numbers, 'dev' for checks)."""
     device = torch.cuda.get_device_name(0) if torch.cuda.is_available() else "CPU"
-    timing = []
+    timing = []                              # one row per timed stage
 
     # 1-2. Ingest and clean (both splits are cleaned; only one is evaluated)
     with timed(timing, "ingest", config.SAMPLE_SIZE):
         dev, test = ingest.load_or_run()
     with timed(timing, "clean & profile", len(dev) + len(test)):
         dev, test, _, _ = clean.run(dev, test, save=save)
-    df = test if split == "test" else dev
+    df = test if split == "test" else dev    # the split that is evaluated in this run
     n = len(df)
 
     # 3. Detect
     with timed(timing, "regex detection", n):
         df = detect_rules.detect(df)
-    with timed(timing, "NER model loading", 0):
+    with timed(timing, "NER model loading", 0):        # loading is timed separately from detection
         detect_ner.load_model()
     with timed(timing, "NER detection", n):
         df = detect_ner.detect(df)
@@ -54,9 +55,9 @@ def run(split="test", save=True):
 
     # 5a. Privacy evaluation
     with timed(timing, "privacy evaluation", n):
-        privacy = pd.DataFrame({name: ev.scores(df, col) for name, col in SYSTEMS.items()})
-        per_type = pd.concat({name: ev.recall_per_type(df, col) for name, col in SYSTEMS.items()}, axis=1)
-        fn, fp = ev.errors(df, "combined_spans")
+        privacy = pd.DataFrame({name: ev.scores(df, col) for name, col in SYSTEMS.items()})         # Table A
+        per_type = pd.concat({name: ev.recall_per_type(df, col) for name, col in SYSTEMS.items()}, axis=1)   # Table B
+        fn, fp = ev.errors(df, "combined_spans")       # error analysis uses the combined detector
 
     # 5b. Utility evaluation
     with timed(timing, "utility models loading", 0):
@@ -66,7 +67,7 @@ def run(split="test", save=True):
         df, utility = ut.run(df)
 
     timing = pd.DataFrame(timing)
-    timing["device"] = device
+    timing["device"] = device                # GPU name, or "CPU"
 
     results = {"docs": df, "privacy": privacy, "recall_per_type": per_type, "utility": utility,
                "missed": fn, "false_positives": fp, "timing": timing}

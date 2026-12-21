@@ -11,17 +11,19 @@ from src import config
 
 
 def _overlaps(a, b):
+    """True if two spans share at least one character."""
     return a["start"] < b["end"] and b["start"] < a["end"]
 
 
 def match(df, pred_col):
     """One row per gold span and one row per predicted span, with match results."""
     gold_rows, pred_rows = [], []
-    for _, r in df.iterrows():
+    for _, r in df.iterrows():                         # one document at a time
         gold = list(r["gold_spans"])
         in_scope = [g for g in gold if g["type"] != config.OUT_OF_SCOPE]
         preds = list(r[pred_col])
 
+        # Recall side: for each in-scope gold item, was it found by any prediction?
         for g in in_scope:
             hits = [p for p in preds if _overlaps(p, g)]
             gold_rows.append({
@@ -31,6 +33,7 @@ def match(df, pred_col):
                 "found_same_type": any(p["type"] == g["type"] for p in hits),   # type-aware
             })
 
+        # Precision side: for each prediction, is it a true positive, a false positive or ignored?
         for p in preds:
             hits = [g for g in in_scope if _overlaps(p, g)]
             if hits:
@@ -49,8 +52,9 @@ def match(df, pred_col):
 
 
 def _prf(tp_pred, n_pred, tp_gold, n_gold):
-    precision = tp_pred / n_pred if n_pred else 0.0
-    recall = tp_gold / n_gold if n_gold else 0.0
+    """Precision, recall and F1 (returns 0 instead of dividing by zero)."""
+    precision = tp_pred / n_pred if n_pred else 0.0    # correct predictions / all scored predictions
+    recall = tp_gold / n_gold if n_gold else 0.0       # gold items found / all in-scope gold items
     f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
     return precision, recall, f1
 
@@ -58,7 +62,7 @@ def _prf(tp_pred, n_pred, tp_gold, n_gold):
 def scores(df, pred_col):
     """Overall precision, recall, F1 (type-agnostic and type-aware) and document leak rate."""
     gold, pred = match(df, pred_col)
-    scored = pred[pred["status"] != "IGNORED"] if len(pred) else pred
+    scored = pred[pred["status"] != "IGNORED"] if len(pred) else pred   # ignored predictions are not counted
     n_pred = len(scored)
 
     p, r, f = _prf((scored["status"] == "TP").sum() if n_pred else 0, n_pred,
@@ -66,11 +70,12 @@ def scores(df, pred_col):
     pt, rt, ft = _prf(scored["same_type"].sum() if n_pred else 0, n_pred,
                       gold["found_same_type"].sum(), len(gold))
 
+    # A document "leaks" if at least one of its in-scope gold items was missed.
     leaked_docs = gold.loc[~gold["found"], "doc_id"].nunique()
     return pd.Series({
         "precision": p, "recall": r, "f1": f,
         "precision (type-aware)": pt, "recall (type-aware)": rt, "f1 (type-aware)": ft,
-        "doc leak rate": leaked_docs / len(df),
+        "doc leak rate": leaked_docs / len(df),          # divided by ALL documents in the split
         "gold items": len(gold), "predicted spans": n_pred,
         "false positives": int((scored["status"] == "FP").sum()) if n_pred else 0,
         "missed (false negatives)": int((~gold["found"]).sum()),
@@ -81,9 +86,9 @@ def recall_per_type(df, pred_col):
     """Gold count and recall per PII type (Table B)."""
     gold, _ = match(df, pred_col)
     table = gold.groupby("type").agg(gold_items=("found", "size"),
-                                     recall=("found", "mean"),
+                                     recall=("found", "mean"),              # mean of True/False = share found
                                      recall_type_aware=("found_same_type", "mean"))
-    return table.reindex([t for t in config.PII_TYPES if t in table.index])
+    return table.reindex([t for t in config.PII_TYPES if t in table.index])   # fixed order of types
 
 
 def errors(df, pred_col):

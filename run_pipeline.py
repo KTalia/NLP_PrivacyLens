@@ -10,16 +10,19 @@ import pandas as pd
 
 from src import pipeline
 
+# Print wide tables in full instead of cutting them with "...".
 pd.set_option("display.width", 200)
 pd.set_option("display.max_columns", None)
 
-if __name__ == "__main__":
+if __name__ == "__main__":      # runs only when started from the command line, not when imported
+    # Read the optional --split argument (default: test).
     parser = argparse.ArgumentParser(description="Run the PrivacyLens anonymisation pipeline.")
     parser.add_argument("--split", choices=["dev", "test"], default="test")
     args = parser.parse_args()
 
-    results = pipeline.run(split=args.split)
+    results = pipeline.run(split=args.split)      # runs all six stages and saves the outputs
 
+    # Print the main result tables to the terminal (they are also saved as CSV files).
     print(f"\n=== Privacy ({args.split}) ===")
     print(results["privacy"].round(3))
     print(f"\n=== Recall per type ({args.split}) ===")
