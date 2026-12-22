@@ -1,4 +1,4 @@
-# 🛡️ PrivacyLens
+# PrivacyLens
 
 PII anonymisation with Hugging Face - course project for DS 509 Natural Language Processing (IBU Skopje).
 
@@ -72,6 +72,8 @@ NLP_PrivacyLens/
 ├── data/                ← data split and manual check
 └── outputs/             ← tables, charts and anonymised text
 ```
+
+[`src/pipeline.py`](src/pipeline.py) defines the pipeline. [`run_pipeline.py`](run_pipeline.py) is the single entry point that runs it from the command line and prints the results.
 
 The pipeline has six stages. Each one is a separate file in [`src/`](src/):
 

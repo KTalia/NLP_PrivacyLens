@@ -6,6 +6,7 @@ Usage (from the project folder, with the venv active):
                                         #   NER threshold comparison, detector comparison, manual-check summary
 """
 import argparse
+from datetime import datetime
 
 import pandas as pd
 
@@ -71,6 +72,9 @@ if __name__ == "__main__":      # runs only when started from the command line, 
     parser.add_argument("--split", choices=["dev", "test"], default="test")
     args = parser.parse_args()
 
+    started = datetime.now()
+    print(f"Run started:  {started:%Y-%m-%d %H:%M:%S} (split: {args.split})")
+
     results = pipeline.run(split=args.split)      # runs all six stages and saves the outputs
 
     # Print the main result tables to the terminal (they are also saved as CSV files).
@@ -87,3 +91,6 @@ if __name__ == "__main__":      # runs only when started from the command line, 
         dev_tables(results)
 
     print("\nAll tables saved to outputs/tables/")
+
+    finished = datetime.now()
+    print(f"Run finished: {finished:%Y-%m-%d %H:%M:%S} (took {(finished - started).total_seconds():.0f} s)")
