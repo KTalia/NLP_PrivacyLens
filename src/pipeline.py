@@ -79,6 +79,9 @@ def run(split="test", save=True):
         anonymise.save(df, f"{split}_anonymised")
         privacy.to_csv(tables / f"{split}_privacy_scores.csv")
         per_type.to_csv(tables / f"{split}_recall_per_type.csv")
+        (config.OUTPUT_DIR / "charts").mkdir(parents=True, exist_ok=True)
+        ev.plot_recall_per_type(per_type, config.OUTPUT_DIR / "charts" / f"{split}_recall_per_type.png",
+                                title=f"Recall per PII type ({split} set)")
         utility.to_csv(tables / f"{split}_utility.csv", header=["value"])
         fn.to_csv(tables / f"{split}_missed_pii.csv", index=False)
         fp.to_csv(tables / f"{split}_false_positives.csv", index=False)

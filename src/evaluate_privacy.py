@@ -6,6 +6,7 @@ Matching rule (brief, section 7.1): a predicted span is correct if it OVERLAPS a
 Gold spans of type OUT_OF_SCOPE are not scored. A prediction that only overlaps
 out-of-scope gold is ignored (it is not a mistake to mask data the dataset calls PII).
 """
+import matplotlib.pyplot as plt
 import pandas as pd
 from src import config
 
@@ -97,3 +98,32 @@ def errors(df, pred_col):
     fn = gold[~gold["found"]][["doc_id", "type", "label", "text"]]
     fp = pred[pred["status"] == "FP"][["doc_id", "type", "source", "rule", "text"]] if len(pred) else pred
     return fn, fp
+
+
+# Colours for the three detectors in the chart (fixed order: regex, NER, combined).
+SYSTEM_COLOURS = {"regex": "#257de0", "NER": "#f47230", "combined": "#00b894"}
+SYSTEM_NAMES = {"regex": "Regex", "NER": "HF NER", "combined": "Combined"}
+
+
+def plot_recall_per_type(per_type, path=None, title="Recall per PII type (test set)"):
+    """Grouped bar chart of recall per PII type for the three detectors; saved as PNG if a path is given."""
+    recall = per_type.xs("recall", axis=1, level=1)                        # one column per detector
+    order = per_type[("combined", "gold_items")].sort_values(ascending=False).index   # most frequent type first
+    recall = recall.loc[order, list(SYSTEM_COLOURS)].rename(columns=SYSTEM_NAMES)
+    fig, ax = plt.subplots(figsize=(8, 4))
+    recall.plot.bar(ax=ax, width=0.8, color=list(SYSTEM_COLOURS.values()), edgecolor="white", linewidth=1)
+    ax.set_ylim(0, 1.05)
+    ax.set_ylabel("Recall")
+    ax.set_xlabel("PII type (most frequent first)")
+    ax.set_title(title)
+    ax.tick_params(axis="x", rotation=0)
+    ax.grid(axis="y", color="#dddddd", linewidth=0.8)
+    ax.set_axisbelow(True)                                                 # grid behind the bars
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+    ax.legend(title="Detector", frameon=False, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.18))
+    fig.tight_layout()
+    if path:
+        fig.savefig(path, dpi=150)
+        plt.close(fig)
+    return ax
