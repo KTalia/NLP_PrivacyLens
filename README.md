@@ -16,7 +16,7 @@ It then checks how much personal data was removed (privacy) and whether the text
 
 ## Install
 
-Steps for Windows PowerShell. On Linux or macOS, use `source .venv/bin/activate` instead of the activation line.
+Steps for Windows PowerShell. On Linux or macOS, `python3 -m venv .venv` and `source .venv/bin/activate` replace the two lines in step 2.
 
 1. Clone the repository:
 
